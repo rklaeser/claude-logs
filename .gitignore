@@ -1,0 +1,15 @@
+# User conversation logs (sensitive data)
+data/
+
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Environment
+.env*.local
+
+# OS files
+.DS_Store
